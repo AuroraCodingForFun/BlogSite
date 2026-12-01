@@ -114,6 +114,16 @@ aside.laterale .brand img {
 aside.laterale .brand p {
   margin: 0;
 }
+aside.laterale .laterale-content {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+aside.laterale.open .laterale-content {
+  display: flex;
+}
 
 img {
     width: auto;
