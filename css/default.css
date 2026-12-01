@@ -97,6 +97,11 @@ nav h6 {
   line-height: 1;
 }
 
+img {
+  width: 65;
+  height: 65;
+}
+
 .brand {
   font-family: "Fredoka", system-ui, sans-serif;
   font-size: 1.25rem;
