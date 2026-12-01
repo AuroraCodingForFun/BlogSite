@@ -36,7 +36,7 @@ tags: [Markdown, Java]
 <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
 <script>
   (function () {
-    const url = "https://raw.githubusercontent.com/AuroraCodingForFun/SocialNetworkAnalysis/refs/heads/main/README.md";
+    const url = "https://raw.githubusercontent.com/AuroraCodingForFun/OOP-Exercises/refs/heads/main/README.md";
     const el = document.getElementById("contenuto");
     fetch(url)
       .then(r => {
