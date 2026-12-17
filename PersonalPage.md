@@ -89,8 +89,6 @@ pet: /images/nav/pets/ponyta.gif
   <img src="/metrics.plugin.isocalendar.fullyear.svg" alt="Full-year calendar" width="48%">
 </p>
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=AuroraCodingForFun&show_icons=true&theme=tokyonight&title_color=00ff2f&icon_color=00ff2f&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
   </div>
 </div>
 
