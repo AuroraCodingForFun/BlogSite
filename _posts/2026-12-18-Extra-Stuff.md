@@ -46,7 +46,7 @@ tags: [Markdown,R]
   </style>
 </head>
 <body>
-  <h1>Heyy</h1>
+  <h1 style="text-align: center;  padding: 20px 20px 20px 20px">Cose a caso che mi va di fare</h1>
 
   <div class="card" style="padding: 16px 25px 30px 50px; border-radius: 25px;"> 
     <form class="contatti" onsubmit="Calcola(event)">
