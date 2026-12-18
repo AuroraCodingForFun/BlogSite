@@ -17,4 +17,17 @@ tags: [Markdown,R]
 
 <body>
   <h1> Heyy</h1>
+
+  <form action="https://formspree.io/f/mgaaqgzz" method="POST" id="mail">
+        <label for="email">From:</label>
+        <input type="number" id="number" name="number" required>
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+        <button  onclick="boringMode()>Send</button>
+      </form>
 </body>
+
+<script>
+  function Calcola(number){
+    return number*10;
+  }
+</script>
