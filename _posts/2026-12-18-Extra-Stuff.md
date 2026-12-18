@@ -49,6 +49,7 @@ tags: [Markdown,R]
   <h1 style="text-align: center;  padding: 20px 20px 20px 20px">Cose a caso che mi va di fare</h1>
 
   <div class="card" style="padding: 16px 25px 30px 50px; border-radius: 25px;"> 
+    <img src"{{ '/images/Terra_macchinina.gif' | relative_url }}">
     <form class="contatti" onsubmit="Calcola(event)">
       <input type="number" id="number" name="number" required>
       <button type="submit">Send</button>
