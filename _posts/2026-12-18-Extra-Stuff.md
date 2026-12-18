@@ -106,8 +106,6 @@ tags: [Markdown,R]
 </form>
 </div>
 
-<br>
-
 <div class="giri-card" style="background: #fcf4a9;">
 <div class="giri-img">
 <img src="{{ '/images/Terra_macchinina.gif' | relative_url }}" alt="La Terra con una macchinina gialla che gira attorno all'equatore">
