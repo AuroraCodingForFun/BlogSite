@@ -78,6 +78,19 @@ tags: [Markdown,R]
   .giri-card { flex-direction: column; padding: 0 1.2rem 1.5rem; }
   .giri-img { margin-top: -0.5rem; }
 }
+.giri-form button {
+  font: inherit;
+  font-weight: 700;
+  background: #2494f5;
+  color: #fff;
+  border: none;
+  padding: 0.45rem 1.4rem;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.giri-form button:hover {
+  background: #1a7fd6;
+}
 </style>
 </head>
 <body>
