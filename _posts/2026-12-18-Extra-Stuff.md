@@ -114,7 +114,7 @@ tags: [Markdown,R]
 </div>
 <form class="giri-form" onsubmit="Saturno(event)">
 <label for="km">Quanti giri attorno a Saturno ha fatto la tua macchina?</label>
-<input type="number" id="km" name="km" min="0" step="any" placeholder="Chilometri della tua macchina" required>
+<input type="number" id="km2" name="km" min="0" step="any" placeholder="Chilometri della tua macchina" required>
 <button type="submit">Send</button>
 <p id="res2" aria-live="polite"></p>
 </form>
@@ -130,8 +130,8 @@ function Terra(e) {
 }
 function Saturno(e) {
   e.preventDefault();
-  const km = Number(document.getElementById("km").value);
-  const giri = km / 8 447 660 938;
+  const km = Number(document.getElementById("km2").value);
+  const giri = km / 8447660938;
   document.getElementById("res2").textContent =
     `Hai fatto ${giri.toLocaleString("it-IT", { maximumFractionDigits: 2 })} giri attorno a Saturno!`;
 }
