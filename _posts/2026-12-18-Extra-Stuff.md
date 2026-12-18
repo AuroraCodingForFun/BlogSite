@@ -19,45 +19,83 @@ tags: [Markdown,R]
   <meta charset="UTF-8">
   <title>Calcola</title>
   <style>
-    :root { --paper: #205a9c; }
-    .contatti {
-      display: flex;
-      flex-direction: column;
-      gap: 0.8rem;
-      max-width: 300px;
-    }
-    .contatti input {
-      font: inherit;
-      padding: 0.6rem 0.8rem;
-      border: 2px solid #2494f5bd;
-      border-radius: 0.3rem;
-    }
-    .contatti button {
-      align-self: center;
-      font: inherit;
-      font-weight: 700;
-      background: #00e909;
-      color: var(--text-color);
-      border: none;
-      padding: 0.6rem 1.4rem;
-      border-radius: 5px;
-      cursor: pointer;
-    }
-  </style>
+:root { --paper: #205a9c; }
+.giri-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  max-width: 520px;
+  padding: 0 1.5rem 0 0;
+  background: #d9d9d9;
+  border-radius: 25px;
+}
+.giri-img {
+  flex-shrink: 0;
+  width: 200px;
+  height: 200px;
+  background: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.giri-img img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.giri-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.6rem;
+}
+.giri-form label {
+  font-size: 1.05rem;
+  line-height: 1.3;
+}
+.giri-form input {
+  font: inherit;
+  width: 100%;
+  padding: 0.5rem 1rem;
+  text-align: center;
+  background: #fff;
+  border: 2px solid #2494f5;
+  border-radius: 999px;
+}
+.giri-form input:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px #2494f540;
+}
+.giri-form #res {
+  margin: 0;
+  font-weight: 700;
+  min-height: 1.3em;
+}
+@media (max-width: 520px) {
+  .giri-card { flex-direction: column; padding: 0 1.2rem 1.5rem; }
+  .giri-img { margin-top: -0.5rem; }
+}
+</style>
 </head>
 <body>
   <h1 style="text-align: center;  padding: 20px 20px 20px 20px">Cose a caso che mi va di fare</h1>
 
-  <div class="card" style="padding: 16px 25px 30px 50px; border-radius: 25px;"> 
-    <img src"{{ '/images/Terra_macchinina.gif' | relative_url }}">
-    <form class="contatti" onsubmit="Calcola(event)">
-      <input type="number" id="number" name="number" required>
-      <button type="submit">Send</button>
-    </form>
-    <p id="res"></p>
+<div class="giri-card">
+  <div class="giri-img">
+    <img src="{{ '/images/Terra_macchinina.gif' | relative_url }}" alt="La Terra con una macchinina gialla che gira attorno all'equatore">
   </div>
 
-
+  <form class="giri-form" onsubmit="Calcola(event)">
+    <label for="km">Quanti giri attorno all'equatore ha fatto la tua macchina?</label>
+    <input type="number" id="km" name="km" min="0" step="any"
+           placeholder="Chilometri della tua macchina" required>
+    <p id="res" aria-live="polite"></p>
+  </form>
+</div>
 
   <script>
     function Calcola(e) {
