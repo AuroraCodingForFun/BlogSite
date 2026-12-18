@@ -93,6 +93,7 @@ tags: [Markdown,R]
     <label for="km">Quanti giri attorno all'equatore ha fatto la tua macchina?</label>
     <input type="number" id="km" name="km" min="0" step="any"
            placeholder="Chilometri della tua macchina" required>
+      <button type="submit">Send</button>
     <p id="res" aria-live="polite"></p>
   </form>
 </div>
@@ -100,8 +101,9 @@ tags: [Markdown,R]
   <script>
     function Calcola(e) {
       e.preventDefault();
-      const n = Number(document.getElementById("number").value);
-      document.getElementById("res").textContent = n * 10;
+      const km = Number(document.getElementById("number").value);
+      const giri= km/40075;
+      document.getElementById("res").textContent = Hai fatto ${giri.toLocaleString("it-IT", { maximumFractionDigits: 2 })} giri dell'equatore!`;
     }
   </script>
 </body>
