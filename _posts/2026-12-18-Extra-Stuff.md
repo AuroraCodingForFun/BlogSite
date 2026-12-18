@@ -18,16 +18,19 @@ tags: [Markdown,R]
 <body>
   <h1> Heyy</h1>
 
-  <form action="https://formspree.io/f/mgaaqgzz" method="POST" id="mail">
+  <form method="POST">
         <label for="email">From:</label>
         <input type="number" id="number" name="number" required>
         <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
         <button  onclick="Calcola(number)">Send</button>
       </form>
+
+      <p id="res"></p>
 </body>
 
 <script>
   function Calcola(number){
     return number*10;
   }
+  document.getElementById("res").innerHTML = Calcola(number);
 </script>
