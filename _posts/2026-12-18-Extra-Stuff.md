@@ -19,7 +19,7 @@ tags: [Markdown,R]
   <meta charset="UTF-8">
   <title>Calcola</title>
   <style>
-    :root { --text-color: #fff; }
+    :root { --paper: #205a9c; }
     .contatti {
       display: flex;
       flex-direction: column;
@@ -48,11 +48,15 @@ tags: [Markdown,R]
 <body>
   <h1>Heyy</h1>
 
-  <form class="contatti" onsubmit="Calcola(event)">
-    <input type="number" id="number" name="number" required>
-    <button type="submit">Send</button>
-  </form>
-  <p id="res"></p>
+  <div class="card" style="padding: 16px 25px 30px 50px; border-radius: 25px;"> 
+    <form class="contatti" onsubmit="Calcola(event)">
+      <input type="number" id="number" name="number" required>
+      <button type="submit">Send</button>
+    </form>
+    <p id="res"></p>
+  </div>
+
+
 
   <script>
     function Calcola(e) {
