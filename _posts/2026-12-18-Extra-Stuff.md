@@ -17,20 +17,14 @@ tags: [Markdown,R]
 
 <body>
   <h1> Heyy</h1>
-
-  <form method="POST">
-        <label for="email">From:</label>
-        <input type="number" id="number" name="number" required>
-        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
-        <button  onclick="Calcola(number)">Send</button>
-      </form>
-
+<input type="number" id="number" name="number" required>
+        <button  onclick="Calcola(document.getElementById('number').value)">Send</button>
       <p id="res"></p>
 </body>
 
 <script>
-  function Calcola(number){
-    return number*10;
+  function Calcola(n){
+    document.getElementById("res").innerHTML = n*10;
   }
-  document.getElementById("res").innerHTML = Calcola(number);
+
 </script>
