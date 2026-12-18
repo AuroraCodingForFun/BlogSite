@@ -22,7 +22,7 @@ tags: [Markdown,R]
         <label for="email">From:</label>
         <input type="number" id="number" name="number" required>
         <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
-        <button  onclick="boringMode()>Send</button>
+        <button  onclick="Calcola(number)">Send</button>
       </form>
 </body>
 
