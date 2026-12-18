@@ -16,7 +16,7 @@ tags: [Markdown,R]
 ---
 
 <style>
-:root { --paper: #630000; }
+:root { --paper: #205a9c; }
 .giri-card {
   display: flex;
   align-items: center;
