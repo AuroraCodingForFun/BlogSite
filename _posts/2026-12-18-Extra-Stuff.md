@@ -131,7 +131,7 @@ function Terra(e) {
 function Saturno(e) {
   e.preventDefault();
   const km = Number(document.getElementById("km").value);
-  const giri = km / 400;
+  const giri = km / 8 447 660 938;
   document.getElementById("res2").textContent =
     `Hai fatto ${giri.toLocaleString("it-IT", { maximumFractionDigits: 2 })} giri attorno a Saturno!`;
 }
