@@ -25,6 +25,7 @@ tags: [Markdown,R]
   padding: 0 1.5rem 0 0;
   background: #d9d9d9;
   border-radius: 25px;
+   max-width: 700px;
 }
 .giri-img {
   flex-shrink: 0;
@@ -47,7 +48,7 @@ tags: [Markdown,R]
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  text-align: center;
+  text-align: left;
   gap: 0.6rem;
 }
 .giri-form label {
@@ -56,9 +57,10 @@ tags: [Markdown,R]
 }
 .giri-form input {
   font: inherit;
-  max-width: 520px;
+   max-width: 320px;
+  width: 100%;
   padding: 0.5rem 1rem;
-  text-align: center;
+  text-align: left;
   background: #fff;
   border: 2px solid #2494f5;
   border-radius: 999px;
