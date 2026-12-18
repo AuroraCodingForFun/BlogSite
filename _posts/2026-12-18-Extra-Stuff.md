@@ -19,6 +19,25 @@ tags: [Markdown,R]
   .hero h1 {
     background-position: center 20% !important;
   }
+  .contatti input,
+.contatti textarea {
+  font: inherit;
+  padding: 0.6rem 0.8rem;
+  border: 2px solid #2494f5bd;
+  border-radius: 0.3rem;
+}
+
+.contatti button {
+  align-self: flex-center;
+  font: inherit;
+  font-weight: 700;
+  background: #00e909;
+  color: var(--text-color);
+  border: none;
+  padding: 0.6rem 1.4rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
 </style>
 <body>
   <h1> Heyy</h1>
