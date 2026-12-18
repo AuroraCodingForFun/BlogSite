@@ -3,7 +3,7 @@ layout: posts
 title: "Random stuff"
 desc: Idk
 mainColor: "#205a9c"
-textColor: "#d5c57b"
+textColor: "#042954"
 accentColor: "#203962"
 button: "#E5EDF5"
 fontTitoli:
