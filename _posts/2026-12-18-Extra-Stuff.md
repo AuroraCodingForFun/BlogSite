@@ -14,7 +14,12 @@ titImage: /images/kghostface.gif
 pet: /images/nav/pets/gengar.gif
 tags: [Markdown,R]
 ---
-
+<style>
+  :root { --paper: #630000; }
+  .hero h1 {
+    background-position: center 20% !important;
+  }
+</style>
 <body>
   <h1> Heyy</h1>
 <input type="number" id="number" name="number" required>
