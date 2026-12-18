@@ -17,7 +17,6 @@ tags: [Markdown,R]
 <html>
 <head>
   <meta charset="UTF-8">
-  <title>Calcola</title>
   <style>
 :root { --paper: #205a9c; }
 .giri-card {
@@ -98,13 +97,14 @@ tags: [Markdown,R]
   </form>
 </div>
 
-  <script>
-    function Calcola(e) {
-      e.preventDefault();
-      const km = Number(document.getElementById("number").value);
-      const giri= km/40075;
-      document.getElementById("res").textContent = Hai fatto ${giri.toLocaleString("it-IT", { maximumFractionDigits: 2 })} giri dell'equatore!`;
-    }
-  </script>
+<script>
+  function Calcola(e) {
+    e.preventDefault();
+    const km = Number(document.getElementById("km").value);
+    const giri = km / 40075;
+    document.getElementById("res").textContent =
+      `Hai fatto ${giri.toLocaleString("it-IT", { maximumFractionDigits: 2 })} giri dell'equatore!`;
+  }
+</script>
 </body>
 </html>
