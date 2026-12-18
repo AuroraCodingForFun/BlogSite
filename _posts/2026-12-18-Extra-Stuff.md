@@ -20,7 +20,6 @@ tags: [Markdown,R]
   display: flex;
   align-items: center;
   gap: 1.5rem;
-  max-width: 520px;
   margin: 2rem auto;
   padding: 0 1.5rem 0 0;
   background: #d9d9d9;
@@ -46,7 +45,7 @@ tags: [Markdown,R]
   flex: 1;
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: flex-start;
   text-align: center;
   gap: 0.6rem;
 }
@@ -56,7 +55,7 @@ tags: [Markdown,R]
 }
 .giri-form input {
   font: inherit;
-  width: 100%;
+  max-width: 520px;
   padding: 0.5rem 1rem;
   text-align: center;
   background: #fff;
