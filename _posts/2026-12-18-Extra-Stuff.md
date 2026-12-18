@@ -2,10 +2,10 @@
 layout: posts
 title: "Random stuff"
 desc: Idk
-mainColor: "#b7130b"
-textColor: "#ff6232"
-accentColor: "#560000"
-button: "#b7130b"
+mainColor: "#205a9c"
+textColor: "#d5c57b"
+accentColor: "#203962"
+button: "#E5EDF5"
 fontTitoli: 
 fontTesto:
 image:
