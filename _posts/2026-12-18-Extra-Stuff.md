@@ -108,7 +108,7 @@ tags: [Markdown,R]
 
 <div class="giri-card" style="background: #fcf4a9;">
 <div class="giri-img">
-<img src="{{ '/images/Terra_macchinina.gif' | relative_url }}" alt="La Terra con una macchinina gialla che gira attorno all'equatore">
+<img src="{{ '/images/Saturno_macchinina.gif' | relative_url }}" alt="La Terra con una macchinina gialla che gira attorno all'equatore">
 </div>
 <form class="giri-form" onsubmit="Saturno(event)">
 <label for="km">Quanti giri attorno a Saturno ha fatto la tua macchina?</label>
