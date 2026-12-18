@@ -14,6 +14,7 @@ titImage: /images/kghostface.gif
 pet: /images/nav/pets/gengar.gif
 tags: [Markdown,R]
 ---
+<html>
 <head>
   <meta charset="UTF-8">
   <title>Calcola</title>
