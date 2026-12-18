@@ -99,7 +99,7 @@ tags: [Markdown,R]
 <div class="giri-img">
 <img src="{{ '/images/Terra_macchinina.gif' | relative_url }}" alt="La Terra con una macchinina gialla che gira attorno all'equatore">
 </div>
-<form class="giri-form" onsubmit="Calcola(event)">
+<form class="giri-form" onsubmit="Terra(event)">
 <label for="km">Quanti giri attorno all'equatore ha fatto la tua macchina?</label>
 <input type="number" id="km" name="km" min="0" step="any" placeholder="Chilometri della tua macchina" required>
 <button type="submit">Send</button>
@@ -107,12 +107,33 @@ tags: [Markdown,R]
 </form>
 </div>
 
+<br>
+
+<div class="giri-card">
+<div class="giri-img">
+<img src="{{ '/images/Terra_macchinina.gif' | relative_url }}" alt="La Terra con una macchinina gialla che gira attorno all'equatore">
+</div>
+<form class="giri-form" onsubmit="Saturno(event)">
+<label for="km">Quanti giri attorno a Saturno ha fatto la tua macchina?</label>
+<input type="number" id="km" name="km" min="0" step="any" placeholder="Chilometri della tua macchina" required>
+<button type="submit">Send</button>
+<p id="res" aria-live="polite"></p>
+</form>
+</div>
+
 <script>
-function Calcola(e) {
+function Terra(e) {
   e.preventDefault();
   const km = Number(document.getElementById("km").value);
   const giri = km / 40075;
   document.getElementById("res").textContent =
     `Hai fatto ${giri.toLocaleString("it-IT", { maximumFractionDigits: 2 })} giri dell'equatore!`;
+}
+function Saturno(e) {
+  e.preventDefault();
+  const km = Number(document.getElementById("km").value);
+  const giri = km / 400;
+  document.getElementById("res").textContent =
+    `Hai fatto ${giri.toLocaleString("it-IT", { maximumFractionDigits: 2 })} giri attorno a Saturno!`;
 }
 </script>
