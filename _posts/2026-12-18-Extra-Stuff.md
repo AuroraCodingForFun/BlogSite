@@ -15,7 +15,7 @@ pet: /images/nav/pets/gengar.gif
 tags: [Markdown,R]
 ---
 <style>
-  :root { --paper: #630000; }
+  :root { --paper: #208b94; }
   .hero h1 {
     background-position: center 20% !important;
   }
