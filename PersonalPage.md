@@ -56,10 +56,10 @@ pet: /images/nav/pets/ponyta.gif
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=00ff2f&fontSize=20&height=60&width=630&text=About%20me" alt="About me" />
 </p>
-<p align="left">
+<p align="left" style="color: white;">
   I'm studying at UNIVE Cà Foscari. I always had a passion for code and new technologies, I hope to make the world a better place and more accessible to everyone. My dream is to live a life I'll never regret
 </p>
-<p align="left">
+<p align="left" style="color: white;">
   🔭 &nbsp;I'm currently working on <strong>My laurea</strong><br>
   🌱 &nbsp;I'm currently learning <strong>C, C++, Python, R and many more...</strong><br>
   😄 &nbsp;Pronouns: <strong>She/her (Lei)</strong>
