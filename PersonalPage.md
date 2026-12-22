@@ -52,13 +52,24 @@ pet: /images/nav/pets/ponyta.gif
     <p align="center">
       <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=f778ba&center=true&vCenter=true&width=715&height=44&lines=I'm%20a%20university%20student%20learning%20how%20to%20code" alt="Typing headlines" />
     </p>
-    
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=00ff2f&fontSize=20&height=60&width=630&text=About%20me" alt="About me" />
+</p>
+<p align="left">
+  I'm studying at UNIVE Cà Foscari. I always had a passion for code and new technologies, I hope to make the world a better place and more accessible to everyone. My dream is to live a life I'll never regret
+</p>
+<p align="left">
+  🔭 &nbsp;I'm currently working on <strong>My laurea</strong><br>
+  🌱 &nbsp;I'm currently learning <strong>C, C++, Python, R and many more...</strong><br>
+  😄 &nbsp;Pronouns: <strong>She/her (Lei)</strong>
+</p>
+
   <p align="center">
     <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=AuroraCodingForFun&show_icons=true&theme=tokyonight&title_color=00ff2f&icon_color=00ff2f&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
     <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=AuroraCodingForFun&layout=compact&theme=tokyonight&title_color=00ff2f&icon_color=00ff2f&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=00ff2f&fontSize=20&height=60&width=630&text=Tech%20Stack" alt="Tech &#39Stack" />
   </p>
-
-<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=00ff2f&fontSize=54&height=60&width=634&text=Tech%20Stack" alt="Tech &#39Stack" />
 <p align="left">
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
@@ -81,18 +92,3 @@ pet: /images/nav/pets/ponyta.gif
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
 </p>
 
-### 📊 GitHub Stats
-<p align="center">
-  <img src="/github-metrics.svg" alt="Metrics" width="48%">
-  <img src="/metrics.plugin.isocalendar.fullyear.svg" alt="Full-year calendar" width="48%">
-</p>
-
-  </div>
-</div>
-
-<script>
-   function toggleGit() {
-          var form = document.getElementById('git');
-          form.style.display = form.style.display === 'none' ? '' : 'none';
-        }
-</script>
