@@ -295,13 +295,22 @@ footer {
   cursor: pointer;
 }
 
-.githubstats{
-   border: 2px solid #42a5f5;
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-    background: #020027;
-    padding: 1.25rem;
+.githubstats {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  background: #020027;
+  border: none;
+  padding: 0;
+}
+
+.githubstats p {
+  margin: 0;
+  padding: 0 1rem; /* solo ai lati, così il testo non tocca il bordo */
+}
+
+.githubstats img {
+  vertical-align: top; /* toglie lo spazietto sotto le immagini */
 }
 
 .git{
