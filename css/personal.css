@@ -301,7 +301,7 @@ footer {
   gap: 2px;
   background: #020027;
   border: none;
-  padding: 0;
+  padding: 5px;
 }
 
 .githubstats p {
