@@ -596,6 +596,11 @@ footer {
     .timeline .container.right::after { left: 22px; right: auto; }
   }
 
+.githubstats,
+.githubstats p {
+  text-align: center;
+}
+
 /* ============================================================
    BORING MODE 
    ============================================================ */
