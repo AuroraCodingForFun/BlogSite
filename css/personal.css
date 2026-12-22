@@ -306,11 +306,11 @@ footer {
 
 .githubstats p {
   margin: 0;
-  padding: 0 1rem; /* solo ai lati, così il testo non tocca il bordo */
+  padding: 0 1rem;
 }
 
 .githubstats img {
-  vertical-align: top; /* toglie lo spazietto sotto le immagini */
+  vertical-align: top;
 }
 
 .git{
