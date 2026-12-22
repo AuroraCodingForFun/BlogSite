@@ -298,7 +298,7 @@ footer {
 .githubstats {
   display: flex;
   flex-direction: column;
-  gap: 0;
+  gap: 2px;
   background: #020027;
   border: none;
   padding: 0;
